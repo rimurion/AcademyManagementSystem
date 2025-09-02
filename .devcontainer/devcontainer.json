@@ -37,6 +37,6 @@
     },
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
-  "postCreateCommand": "dotnet restore && dotnet build",
-  "postStartCommand": "echo 'ASP.NET Core environment ready!'"
+  "postCreateCommand": "dotnet restore && dotnet ef database update",
+  "postStartCommand": "echo 'Codespace ready!'"
 }
